@@ -8,6 +8,6 @@
 5. Atom
 6. Ubuntu-Windows 폴더 공유
    https://gamdekong.tistory.com/65
-   https://studyforus.tistory.com/226
+   비밀번호 설정: https://webnautes.tistory.com/490
 
    
