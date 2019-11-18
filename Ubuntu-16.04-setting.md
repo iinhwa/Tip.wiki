@@ -7,7 +7,7 @@
    https://cupjoo.tistory.com/1
 5. Ubuntu-Windows 폴더 공유
    https://gamdekong.tistory.com/65
-   비밀번호 설정: https://webnautes.tistory.com/490
+   (비밀번호 설정: https://webnautes.tistory.com/490)
 6. 새 하드 추가
    https://psychoria.tistory.com/521
 7. Atom
