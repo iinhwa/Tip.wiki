@@ -6,5 +6,8 @@
 4. 한영키
    https://cupjoo.tistory.com/1
 5. Atom
+6. Ubuntu-Windows 폴더 공유
+   https://gamdekong.tistory.com/65
+   https://studyforus.tistory.com/226
 
    
