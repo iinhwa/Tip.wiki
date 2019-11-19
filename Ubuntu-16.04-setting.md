@@ -9,7 +9,7 @@
    https://gamdekong.tistory.com/65
    (비밀번호 설정: https://webnautes.tistory.com/490)
 6. 새 하드 추가
-   https://psychoria.tistory.com/521 https://m.blog.naver.com/kimmingul/220639741333
+   https://psychoria.tistory.com/521 https://m.blog.naver.com/kimmingul/220639741333, chmod 777 써줘야 수정가능
 7. Atom
 
    
