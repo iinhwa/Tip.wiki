@@ -3,6 +3,8 @@
    System Setting -> Network -> Options -> IPv4 Settings
 3. gpu 드라이버, CUDA, cudnn
    https://jellysong.tistory.com/12
+import torch
+print(torch.cuda.get_device_name(0)) #잘 깔렸는지 확인
 4. 한영키
    https://cupjoo.tistory.com/1
 5. Ubuntu-Windows 폴더 공유
@@ -10,5 +12,7 @@
    (비밀번호 설정: https://webnautes.tistory.com/490)
 6. 새 하드 추가
    https://psychoria.tistory.com/521 https://m.blog.naver.com/kimmingul/220639741333, chmod 777-수정가능
+
+
 
    
