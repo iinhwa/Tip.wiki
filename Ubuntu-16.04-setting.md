@@ -1,7 +1,7 @@
 1. 부팅디스트로 설치
 2. 네트워크 연결
    System Setting -> Network -> Options -> IPv4 Settings
-3. gpu 드라이버, CUDA, cudnn
+3. gpu 드라이버, CUDA, cudnn(8.0 깔지말고 9.0 깔기)
    https://jellysong.tistory.com/12
 import torch
 print(torch.cuda.get_device_name(0)) #잘 깔렸는지 확인
