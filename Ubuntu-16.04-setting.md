@@ -16,4 +16,6 @@ print(torch.cuda.get_device_name(0)) #잘 깔렸는지 확인
 
 apt-get 오류 해결방법
 https://blackcon.tistory.com/138
+
+nvidia 드라이버 재설치
    
