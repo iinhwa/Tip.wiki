@@ -18,4 +18,4 @@ apt-get 오류 해결방법
 https://blackcon.tistory.com/138
 
 nvidia 드라이버 재설치
-   
+https://eee2.tistory.com/10
