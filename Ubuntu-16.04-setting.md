@@ -14,5 +14,6 @@ print(torch.cuda.get_device_name(0)) #잘 깔렸는지 확인
    https://psychoria.tistory.com/521 https://m.blog.naver.com/kimmingul/220639741333, chmod 777-수정가능
 
 
-
+apt-get 오류 해결방법
+https://blackcon.tistory.com/138
    
