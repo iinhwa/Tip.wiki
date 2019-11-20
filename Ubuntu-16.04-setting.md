@@ -5,6 +5,7 @@
    https://jellysong.tistory.com/12
 import torch
 print(torch.cuda.get_device_name(0)) #잘 깔렸는지 확인
+   https://developer-thislee.tistory.com/14
 4. 한영키
    https://cupjoo.tistory.com/1
 5. Ubuntu-Windows 폴더 공유
