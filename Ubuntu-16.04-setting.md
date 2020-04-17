@@ -20,3 +20,5 @@ https://blackcon.tistory.com/138
 
 nvidia 드라이버 재설치
 https://eee2.tistory.com/10
+
+conda install pytorch==1.2.0 torchvision==0.4.0 cudatoolkit=9.2 -c pytorch
